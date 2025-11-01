@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "sachin",
+      "place": "mumbai",
+      "phone": "3244443243"
+    },
+    {
+      "id": "2",
+      "name": "sumit",
+      "place": "ghaziabad",
+      "phone": "8989989999"
+    },
+    {
+      "id": " 3",
+      "name": " jyoti",
+      "place": " Noida",
+      "phone": "8788988888 "
+    },
+    {
+      "id": " 4",
+      "name": " Thakur",
+      "place": "Faridabad",
+      "phone": "9789796789 "
+    }
+  ]
+}
